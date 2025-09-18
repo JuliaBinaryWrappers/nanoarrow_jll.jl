@@ -1,0 +1,160 @@
+[[nanoarrow]]
+arch = "aarch64"
+git-tree-sha1 = "d1f4e2a57b4902c5ae728a9ce513755c9229804c"
+os = "macos"
+
+    [[nanoarrow.download]]
+    sha256 = "3ff2c848ecbd8f4897c2b8344acaee2fbb703dd684409793e37bc95e9e1d7c5c"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.aarch64-apple-darwin.tar.gz"
+[[nanoarrow]]
+arch = "aarch64"
+git-tree-sha1 = "4f97070e1321bc74aca7f86b4dc7e78d7b52c949"
+libc = "glibc"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "a02dc3e79b1eda23b22af2c4b5f090e6395779a6f29772873e17d995a01096de"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.aarch64-linux-gnu.tar.gz"
+[[nanoarrow]]
+arch = "aarch64"
+git-tree-sha1 = "b97e8a3708ecbdfe5713fbfcd33deea26346608f"
+libc = "musl"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "6547d33db79c0d480ea4caff12631c5dde7fc34f94ad4e14e2abe60ac4eeac06"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.aarch64-linux-musl.tar.gz"
+[[nanoarrow]]
+arch = "aarch64"
+git-tree-sha1 = "077773c22f1b5185004a1d8a9d50a11020c9f2bb"
+os = "freebsd"
+
+    [[nanoarrow.download]]
+    sha256 = "e8c0239e60978b7f4f7f7e82b806e5f5f645d682fd79693dab2d6c0d3c3adccf"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.aarch64-unknown-freebsd.tar.gz"
+[[nanoarrow]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "a4ec71f9b8e2b8bb907214045624f847c0f7e16d"
+libc = "glibc"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "6d50a1007f07ad808cb626598c9740a3c165731f1475b4d2e343aabe7e6340d1"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.armv6l-linux-gnueabihf.tar.gz"
+[[nanoarrow]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "de358dd7ef413c156e443b27c1fc3e09f86deba5"
+libc = "musl"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "29527000b3362714b29f945377f2fa7398346a119355af30b6a194e9fe19e175"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.armv6l-linux-musleabihf.tar.gz"
+[[nanoarrow]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "e961a520f5d00cacc83378896a88307bcebb81a4"
+libc = "glibc"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "460685274c34da885a0dc76f24b40562f2119aabeb5672ccf991bde4c7d81918"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.armv7l-linux-gnueabihf.tar.gz"
+[[nanoarrow]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "a9882a92a87850515b7af203ffe045d604ed2597"
+libc = "musl"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "e9db1632a390c1d4bc45edd656174379caaf49bd5c8d5db1547864f2d6568b3c"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.armv7l-linux-musleabihf.tar.gz"
+[[nanoarrow]]
+arch = "i686"
+git-tree-sha1 = "4f9a3d9eb9905795316a6c13df693a5f1132fbcd"
+libc = "glibc"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "a2a01be4be73a29377be619bcd30a5d941d25580066b651c3f3735a3cf6ae8b5"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.i686-linux-gnu.tar.gz"
+[[nanoarrow]]
+arch = "i686"
+git-tree-sha1 = "6b54ff4f36bb45257084ebb5f2523c859c9ee9bd"
+libc = "musl"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "e3592d4d335f2b46d73afc7d9c08e71c1de2ce26da0957eb764f0feb46522aa3"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.i686-linux-musl.tar.gz"
+[[nanoarrow]]
+arch = "i686"
+git-tree-sha1 = "612f3fc78f2a3981353f40d36c89b4fc1a67bf80"
+os = "windows"
+
+    [[nanoarrow.download]]
+    sha256 = "c5cbfa3abe40c81e40684cc6e5b86ee7cb9cbd7a05d30e909d6fdbee1519a802"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.i686-w64-mingw32.tar.gz"
+[[nanoarrow]]
+arch = "powerpc64le"
+git-tree-sha1 = "7b2d77d9838f4a805a641770222cf01c7b29dd2b"
+libc = "glibc"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "0df470cb161f909875b4b9f08cffd8967136d8a24c5855f73470beaef9c26770"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.powerpc64le-linux-gnu.tar.gz"
+[[nanoarrow]]
+arch = "riscv64"
+git-tree-sha1 = "ee2c23c39c609941497f09d97fb29457bc197c82"
+libc = "glibc"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "fea4eff713e95a579ec5edef348f92345e79ecb32a5421ce2b3558a20183ceb6"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.riscv64-linux-gnu.tar.gz"
+[[nanoarrow]]
+arch = "x86_64"
+git-tree-sha1 = "c86e31a40da7855d22f5b35e66f98f40e326cbc1"
+os = "macos"
+
+    [[nanoarrow.download]]
+    sha256 = "fac19d9be034c0051736e446910666e676a12b4b32810a527b269ac4f56e1074"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.x86_64-apple-darwin.tar.gz"
+[[nanoarrow]]
+arch = "x86_64"
+git-tree-sha1 = "064db0b490f1d7d41104f31f206ceafec56f13a1"
+libc = "glibc"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "78275ed61075b9ea12d44025925623945742429aabdf0aaff04df2674b25f8fa"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.x86_64-linux-gnu.tar.gz"
+[[nanoarrow]]
+arch = "x86_64"
+git-tree-sha1 = "5e134375df53bb7a034824bf6112f70cfdfa7000"
+libc = "musl"
+os = "linux"
+
+    [[nanoarrow.download]]
+    sha256 = "67d3a3c7294b0f4ee80bd90a418c362258e6732282e7a776d2b551c28df93010"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.x86_64-linux-musl.tar.gz"
+[[nanoarrow]]
+arch = "x86_64"
+git-tree-sha1 = "ec6e9045306e41fc536ab22f6942a1c0aea8d660"
+os = "freebsd"
+
+    [[nanoarrow.download]]
+    sha256 = "4ce27f19e2f9e754e5022f7f5d6ad3e9e8b0674460cf15409057aa30e14ed7a3"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.x86_64-unknown-freebsd.tar.gz"
+[[nanoarrow]]
+arch = "x86_64"
+git-tree-sha1 = "7797ab214ab2b37621d12e801fd52aa4adfda693"
+os = "windows"
+
+    [[nanoarrow.download]]
+    sha256 = "3575ce7e52d062f6a31325eb87abdf3cdf436cd77c97461422ed8be907dc01ab"
+    url = "https://github.com/JuliaBinaryWrappers/nanoarrow_jll.jl/releases/download/nanoarrow-v0.7.0+0/nanoarrow.v0.7.0.x86_64-w64-mingw32.tar.gz"
